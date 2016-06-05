@@ -1,3 +1,5 @@
+# Performance comparison with other cryptographic file systems
+
 Here is a quick benchmark to test both file and device encryption methods.
 
 CPU
