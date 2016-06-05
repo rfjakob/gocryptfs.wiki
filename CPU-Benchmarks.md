@@ -1,4 +1,4 @@
-Originally written by [@lxp}(https://github.com/lxp) in [Issue #23](https://github.com/rfjakob/gocryptfs/issues/23)
+Originally written by [@lxp](https://github.com/lxp) in [Issue #23](https://github.com/rfjakob/gocryptfs/issues/23)
 
 ```
 $ go version
