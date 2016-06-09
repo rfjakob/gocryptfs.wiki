@@ -35,7 +35,7 @@ As mentioned earlier, double-check that you remember the passphrase for `/new` a
 
 ```
 $ shopt -s dotglob
-$ rsync -av --remove-source-files /old/* /new
+$ rsync -a -P --remove-source-files /old/* /new
 ```
 
 As above, `dotglob` makes sure that dotfiles in `/old/` are copied as well.
