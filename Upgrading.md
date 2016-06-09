@@ -46,7 +46,7 @@ When rsync is finished, it will leave an empty directory tree in `/old`. A safe 
 find /old -type d -delete
 ```
 
-This is safer than `rm -R` because it will only remove directories and error out if any files are left behind. Note that it will also try to delete the mountpoint `/old` and fail at doing so. This is expected:
+This is safer than `rm -R` because it will only remove directories and error out if any files are left behind. Note that it will also try to delete the mountpoint `/old` and fail at doing so. This is expected,
 ```
 find: cannot delete ‘/old’: Device or resource busy
 ```
