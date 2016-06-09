@@ -1,1 +1,1 @@
-Welcome to the gocryptfs wiki!
+### Table of contents is on the right -------->
