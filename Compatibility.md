@@ -17,4 +17,4 @@ As seen on the table below, v1.0 will be the first version to drop support for v
 
 ### Upgrading
 
-Upgrading a filesystem simply means creating a new filesystem and copying all the data over. See the "[Upgrading](https://github.com/rfjakob/gocryptfs/wiki/Upgrading)" for more information.
+Upgrading a filesystem simply means creating a new filesystem and copying all the data over. See the "[Upgrading](https://github.com/rfjakob/gocryptfs/wiki/Upgrading)" page for more information.
