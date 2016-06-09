@@ -25,7 +25,7 @@ $ shopt -s dotglob
 $ rsync -av /old/* /new
 ```
 
-The bash option `dotglob` makes sure that `/old/*` also matches hidden files (dotfiles). If you don't have any in /old (check with `ls -la /old`), you can skip that.
+The bash option `shopt -s dotglob` makes sure that `/old/*` also matches hidden files (dotfiles). If you don't have any in /old (check with `ls -la /old`), you can skip that command.
 
 #### Space-efficient move
 
