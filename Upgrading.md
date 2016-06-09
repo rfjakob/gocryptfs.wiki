@@ -50,3 +50,4 @@ This is safer than `rm -R` because it will only remove directories and error out
 ```
 find: cannot delete ‘/old’: Device or resource busy
 ```
+but no other errors should be printed.
