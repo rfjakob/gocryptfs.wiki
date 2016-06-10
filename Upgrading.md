@@ -1,6 +1,6 @@
 ### Upgrading a gocryptfs filesystem
 
-To upgrade your filesystem, you create a new empty one with the newer version of gocryptfs, mount it, and copy all the files over.
+To upgrade your filesystem, you create a new empty one with the newer version of gocryptfs (currently v0.11), mount it, and copy all the files over.
 
 Let's assume you have an old gocryptfs filesystem stored in `/old.enc`, mounted to `/old`. You have created a new filesystem in `/new.enc` and mounted it to `/new`. The `df -Th` output would look like this:
 
