@@ -1,6 +1,3 @@
-Mounting gocryptfs on login using pam_mount
-===========================================
-
 This works on Fedora 24 with active SELinux. Feedback on other platforms
 is welcome.
 
