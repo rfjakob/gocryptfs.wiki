@@ -1,4 +1,12 @@
-This works on Fedora 24 with active SELinux. Feedback on other platforms
+This works on Fedora 24 with active SELinux.
+
+This also works on Ubuntu 16.04 LTS after installing libpam-mount:
+```
+$ sudo apt-get install libpam-mount
+```
+
+
+Feedback on other platforms
 is welcome.
 
 gocryptfs
