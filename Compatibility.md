@@ -38,7 +38,7 @@ Support flags:
 * Y = full functionality
 * W = a warning is printed on mount, otherwise full functionality
 * RO = can only be mounted read-only
-* - = can not be mounted
+* \- = can not be mounted
 
 ### Upgrading
 
