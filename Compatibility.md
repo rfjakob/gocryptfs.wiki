@@ -18,13 +18,13 @@ As seen on the tables below, v1.0 will be the first version to drop support for 
 
 ##### v0.7 and higher:
 
-|                                           | can be mounted on ▶ | v0.7, v0.8 | v0.9, v0.10, v0.11, <br> v1.0, v1.1, v1.2 | v1.1, v1.2 | v1.3 |
-|-------------------------------------------|---------------------|------------|-------------------------------------------|------------|------|
-| ▼ **created by**                          | ▼ **feature flags** |            |                                           |            |      |
-| v0.7, v0.8                                | DEG                 | Y          | Y                                         | Y          | Y    |
-| v0.9, v0.10, v0.11, <br> v1.0, v1.1, v1.2 | DEGL                | -          | Y                                         | Y          | Y    |
-| v1.1, v1.2 <br>(reverse mode)             | DEGLA               | -          | -                                         | Y          | Y    |
-| v1.3                                      | DEGLH               | -          | -                                         | -          | Y    |
+|                                           | can be mounted on ▶ | v0.7, v0.8 | v0.9, v0.10, v0.11, <br> v1.0, v1.1, v1.2 | v1.1, v1.2 | v1.3, v1.4 |
+|-------------------------------------------|---------------------|------------|-------------------------------------------|------------|------------|
+| ▼ **created by**                          | ▼ **feature flags** |            |                                           |            |            |
+| v0.7, v0.8                                | DEG                 | Y          | Y                                         | Y          | Y          |
+| v0.9, v0.10, v0.11, <br> v1.0, v1.1, v1.2 | DEGL                | -          | Y                                         | Y          | Y          |
+| v1.1, v1.2 <br>(reverse mode)             | DEGLA               | -          | -                                         | Y          | Y          |
+| v1.3, v.14                                | DEGLH               | -          | -                                         | -          | Y          |
 
 Feature flags:
 * D = DirIV
