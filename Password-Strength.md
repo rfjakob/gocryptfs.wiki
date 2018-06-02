@@ -4,6 +4,7 @@ Character Set | Password length | Password length
 -- | -- | --
 (number of different characters) | for >= 64 bits of entropy | for >= 128 bits of entropy
 `0-9` (10) | 20 | 39
+`a-z` (26) | 14 | 28
 `a-z0-9` (36) | 13 | 25
 `A-Za-z0-9` (62) |  11 | 22
 `A-Za-z0-9%$&/...` (95) |  10 | 20
@@ -12,4 +13,4 @@ gocryptfs uses *scrypt* password hashing. The [scrypt paper](https://www.tarsnap
 
 ![scrypt-table1](https://user-images.githubusercontent.com/286847/40873575-2b7c6436-6663-11e8-827c-ee327269d826.png)
 
-So it would cost 43 Billion Dollars to crack a 64-bit password. Adding another alphanumeric character multiplies the cost by 62.
+So it would cost 43 Billion Dollars to crack a 10 chars = 64 bit password. Adding another alphanumeric character multiplies the cost by 62.
