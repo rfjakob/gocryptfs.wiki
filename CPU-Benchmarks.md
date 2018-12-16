@@ -1,6 +1,9 @@
 Originally written by [@lxp](https://github.com/lxp) in [Issue #23](https://github.com/rfjakob/gocryptfs/issues/23)
 
-Note that Benchmark4kEncStupidGCM = OpenSSL and Benchmark4kEncGoGCM = Go stdlib.
+Note that
+* Benchmark4kEncStupidGCM = OpenSSL,
+* Benchmark4kEncGoGCM = Go stdlib.
+
 In recent gocryptfs versions you can run `gocryptfs -speed` to run the benchmarks and get nicer output.
 
 The tests were run on `go version go1.6 linux/amd64`.
