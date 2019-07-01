@@ -47,16 +47,6 @@ Benchmark4kEncGoGCM-4    	  500000	      2422 ns/op	1690.86 MB/s
 
 **Ivy Bridge (Launch: Q2'12)**
 ```
-$ cat /proc/cpuinfo 
-model name	: Intel(R) Core(TM) i5-3570 CPU @ 3.40GHz
-flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx rdtscp lm constant_tsc arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc aperfmperf eagerfpu pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm ida arat epb xsaveopt pln pts dtherm tpr_shadow vnmi flexpriority ept vpid fsgsbase smep erms
-$ ./stupidgcm.test -test.bench .
-PASS
-Benchmark4kEncStupidGCM-4	  200000	     14684 ns/op	 278.94 MB/s
-Benchmark4kEncGoGCM-4    	  300000	      7792 ns/op	 525.62 MB/s
-```
-
-```
 $ grep 'model name\|flags' /proc/cpuinfo | head -n2
 model name	: Intel(R) Core(TM) i5-3470 CPU @ 3.20GHz
 flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx rdtscp lm constant_tsc arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm cpuid_fault epb pti tpr_shadow vnmi flexpriority ept vpid fsgsbase smep erms xsaveopt dtherm ida arat pln pts
@@ -66,6 +56,16 @@ $ gocryptfs -speed
 AES-GCM-256-OpenSSL 	 546.39 MB/s	
 AES-GCM-256-Go      	 828.67 MB/s	(selected in auto mode)
 AES-SIV-512-Go      	 158.73 MB/s	
+```
+
+```
+$ cat /proc/cpuinfo 
+model name	: Intel(R) Core(TM) i5-3570 CPU @ 3.40GHz
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx rdtscp lm constant_tsc arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc aperfmperf eagerfpu pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm ida arat epb xsaveopt pln pts dtherm tpr_shadow vnmi flexpriority ept vpid fsgsbase smep erms
+$ ./stupidgcm.test -test.bench .
+PASS
+Benchmark4kEncStupidGCM-4	  200000	     14684 ns/op	 278.94 MB/s
+Benchmark4kEncGoGCM-4    	  300000	      7792 ns/op	 525.62 MB/s
 ```
 
 **Sandy Bridge (Launch: Q1'11)**
