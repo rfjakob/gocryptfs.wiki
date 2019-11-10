@@ -6,7 +6,7 @@ A collection of wisdom and best practices.  Use this after careful consideration
 
 * Do backup you `gocryptfs.diriv`
 
-  This file isn't secret.  See [https://github.com/rfjakob/gocryptfs/issues/37](Issue 37).
+  This file isn't secret.  See [Issue 37](https://github.com/rfjakob/gocryptfs/issues/37).
 
 * Use a strong passphrase/password!
 
