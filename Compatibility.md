@@ -14,7 +14,7 @@ As seen on the tables below, v1.0 was the only version so far to drop support fo
 | v0.7, v0.8                                | DEG                 | Y          | Y                                         | Y          | Y          |
 | v0.9, v0.10, v0.11, <br> v1.0, v1.1, v1.2 | DEGL                | -          | Y                                         | Y          | Y          |
 | v1.1, v1.2 <br>(reverse mode)             | DEGLA               | -          | -                                         | Y          | Y          |
-| v1.3 and later                                | DEGLAH & DEGLH               | -          | -                                         | -          | Y          |
+| v1.3 and later                                | DEGLRAH & DEGLRH               | -          | -                                         | -          | Y          |
 
 ##### Historical versions (v0.6 and earlier)
 
@@ -33,6 +33,7 @@ Feature flags:
 * L = LongNames
 * A = AESSIV
 * H = HKDF
+* R = Raw64
 
 Support flags:
 * Y = full functionality
