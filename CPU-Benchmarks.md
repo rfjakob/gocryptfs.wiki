@@ -153,6 +153,15 @@ AES-GCM-256-Go            17.24 MB/s
 AES-SIV-512-Go            17.58 MB/s
 ```
 
+From https://github.com/rfjakob/gocryptfs/issues/452#issuecomment-593334109 :
+```
+$ ./gocryptfs.xchacha20.armv7 --speed
+AES-GCM-256-OpenSSL         N/A
+AES-GCM-256-Go            17.04 MB/s    (selected in auto mode)
+AES-SIV-512-Go            14.79 MB/s
+XChaCha20-Poly1305-Go     23.37 MB/s
+```
+
 ```
 $ openssl speed -evp chacha20-poly1305 && openssl speed -evp aes-256-gcm
 ...
