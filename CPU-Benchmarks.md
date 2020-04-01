@@ -140,6 +140,17 @@ Benchmark4kEncGoGCM-2    	   10000	    194095 ns/op	  21.10 MB/s
 
 Data gathered by @DavyLandman ([post](https://github.com/rfjakob/gocryptfs/issues/452#issuecomment-586453188)), thank you very much!
 
+### Raspberry Pi 4 Model B (4 x Cortex A72 @ 1.5GHz)
+
+Ubuntu 19.10, 64-bit
+
+```
+$ ./gocryptfs -speed
+AES-GCM-256-OpenSSL 	  21.46 MB/s	(selected in auto mode)
+AES-GCM-256-Go      	  21.65 MB/s	
+AES-SIV-512-Go      	  17.59 MB/s	
+```
+
 ### Odroid XU4 (Exynos 5422 - ARM Cortex-A15 - 2 GHz)
 ```
 model name      : ARMv7 Processor rev 3 (v7l)
