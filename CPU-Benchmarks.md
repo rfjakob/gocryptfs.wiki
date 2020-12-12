@@ -151,6 +151,15 @@ AES-GCM-256-Go      	  21.65 MB/s
 AES-SIV-512-Go      	  17.59 MB/s	
 ```
 
+From https://github.com/rfjakob/gocryptfs/issues/531#issue-760624096 , Raspberry Pi 4b running ubuntu 20.10 64bit 
+```
+gocryptfs 1.8.0; go-fuse 2.0.3; 2020-11-27 go1.15.5 linux/arm64
+AES-GCM-256-OpenSSL 	  21.44 MB/s	(selected in auto mode)
+AES-GCM-256-Go      	  21.06 MB/s	
+AES-SIV-512-Go      	  17.70 MB/s	
+XChaCha20-Poly1305-Go	 122.86 MB/s	
+```
+
 ### Odroid XU4 (Exynos 5422 - ARM Cortex-A15 - 2 GHz)
 ```
 model name      : ARMv7 Processor rev 3 (v7l)
