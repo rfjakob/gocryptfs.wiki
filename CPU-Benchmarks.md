@@ -138,7 +138,9 @@ Benchmark4kEncGoGCM-2    	   10000	    194095 ns/op	  21.10 MB/s
 
 ### ARM devices
 
-**Apple M1** ( https://github.com/rfjakob/gocryptfs/issues/556#issuecomment-848079309 )
+#### Apple M1
+
+From https://github.com/rfjakob/gocryptfs/issues/556#issuecomment-848079309
 
 ```
 % gocryptfs -speed
@@ -151,7 +153,7 @@ XChaCha20-Poly1305-Go	 747.43 MB/s	(benchmark only, not selectable yet)
 
 Data gathered by @DavyLandman ([post](https://github.com/rfjakob/gocryptfs/issues/452#issuecomment-586453188)), thank you very much!
 
-### Raspberry Pi 4 Model B (4 x Cortex A72 @ 1.5GHz)
+#### Raspberry Pi 4 Model B (4 x Cortex A72 @ 1.5GHz)
 
 Ubuntu 19.10, 64-bit
 
@@ -171,7 +173,7 @@ AES-SIV-512-Go      	  17.70 MB/s
 XChaCha20-Poly1305-Go	 122.86 MB/s	
 ```
 
-### Odroid XU4 (Exynos 5422 - ARM Cortex-A15 - 2 GHz)
+#### Odroid XU4 (Exynos 5422 - ARM Cortex-A15 - 2 GHz)
 ```
 model name      : ARMv7 Processor rev 3 (v7l)
 Features        : half thumb fastmult vfp edsp neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae
@@ -205,7 +207,7 @@ aes-256-gcm          40323.87k   49980.74k    64734.47k    70323.03k    71862.66
 
 
  
-### Raspberry Pi 3 B rev 1.2 (BCM2835 - ARM Cortex-A53 - 1.2Ghz)
+#### Raspberry Pi 3 B rev 1.2 (BCM2835 - ARM Cortex-A53 - 1.2Ghz)
 ```
 model name      : ARMv7 Processor rev 4 (v7l)
 Features        : half thumb fastmult vfp edsp neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae evtstrm crc32
@@ -230,7 +232,7 @@ aes-256-gcm          16137.38k    19500.97k    20668.33k    20986.20k    21127.1
 
 
 
-### Raspberry Pi B rev 2 (BCM2835 - ARM 11 - 700Mhz)
+#### Raspberry Pi B rev 2 (BCM2835 - ARM 11 - 700Mhz)
 ```
 model name      : ARMv6-compatible processor rev 7 (v6l)
 Features        : half thumb fastmult vfp edsp java tls
