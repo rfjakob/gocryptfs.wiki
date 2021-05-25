@@ -138,7 +138,7 @@ Benchmark4kEncGoGCM-2    	   10000	    194095 ns/op	  21.10 MB/s
 
 ### ARM devices
 
-#### Apple M1
+#### Apple M1 (Launch: Q4'2020)
 
 From https://github.com/rfjakob/gocryptfs/issues/556#issuecomment-848079309
 
