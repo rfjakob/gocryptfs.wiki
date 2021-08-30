@@ -117,7 +117,7 @@ AES-GCM-256-Go      	  49.53 MB/s
 AES-SIV-512-Go      	  38.37 MB/s
 ```
 
-** Intel i3-540 (Clarkdale, launch: Q1'10)
+** Intel i3-540 (Clarkdale, launch: Q1'10) **
 
 From https://github.com/rfjakob/gocryptfs/issues/452#issuecomment-907992060
 ```
