@@ -117,6 +117,17 @@ AES-GCM-256-Go      	  49.53 MB/s
 AES-SIV-512-Go      	  38.37 MB/s
 ```
 
+** Intel i3-540 (Clarkdale, launch: Q1'10)
+
+From https://github.com/rfjakob/gocryptfs/issues/452#issuecomment-907992060
+```
+gocryptfs v2.1-38-ge69a857; go-fuse v2.1.1-0.20210825171523-3ab5d95a30ae; 2021-08-29 go1.16.6 linux/amd64
+AES-GCM-256-OpenSSL       43.77 MB/s    (selected in auto mode)
+AES-GCM-256-Go            22.20 MB/s
+AES-SIV-512-Go            18.06 MB/s
+XChaCha20-Poly1305-Go    196.78 MB/s    (use via -xchacha flag)
+```
+
 **Nehalem (Launch: Q3'09)**
 ```
 $ cat /proc/cpuinfo 
