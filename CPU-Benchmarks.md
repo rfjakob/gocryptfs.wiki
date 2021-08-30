@@ -224,8 +224,18 @@ chacha20-poly1305    30020.39k    63560.13k    77169.32k    82019.33k    83536.5
 aes-256-gcm          16137.38k    19500.97k    20668.33k    20986.20k    21127.17k    21135.36k
 ```
 
+#### Orange Pi One (Allwinner H3 - 4 x Cortex-A7 @ 1.2 GHz)
 
+From https://github.com/rfjakob/gocryptfs/issues/452#issuecomment-908377316
 
+```
+$ ./gocryptfs -speed
+gocryptfs v2.1-44-g4e3b770; go-fuse v2.1.1-0.20210825171523-3ab5d95a30ae; 2021-08-30 go1.15.9 linux/arm
+AES-GCM-256-OpenSSL       14.42 MB/s    (selected in auto mode)
+AES-GCM-256-Go             3.72 MB/s
+AES-SIV-512-Go             3.46 MB/s
+XChaCha20-Poly1305-Go     11.39 MB/s    (use via -xchacha flag)
+```
 
 #### Raspberry Pi B rev 2 (BCM2835 - ARM 11 - 700Mhz)
 ```
