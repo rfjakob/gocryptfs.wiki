@@ -1,8 +1,11 @@
+### Test your CPU: Run `gocryptfs -speed`
+
 Originally written by [@lxp](https://github.com/lxp) in [Issue #23](https://github.com/rfjakob/gocryptfs/issues/23)
 
-Note that
-* Benchmark4kEncStupidGCM = OpenSSL through our stupidgcm wrapper,
-* Benchmark4kEncGoGCM = Go stdlib.
+Older benchmarks have
+
+* Benchmark4kEncStupidGCM = AES-GCM-256-OpenSSL,
+* Benchmark4kEncGoGCM = AES-GCM-256-Go.
 
 In recent gocryptfs versions you can run `gocryptfs -speed` to run the benchmarks and get nicer output.
 
