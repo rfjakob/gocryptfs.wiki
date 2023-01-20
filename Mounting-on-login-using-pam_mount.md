@@ -35,10 +35,17 @@ Replace `YOURUSERNAME` with your user name.
 
 PAM config
 ----------
-
-An example `/etc/pam.d/sshd` on Fedora 24 and an example `/etc/pam.d/sddm` on Fedora 31 Workstation is shown below. Basically, pam_mount must be called two times:
+PAM config located at `/etc/pam.d/`.
+Basically, pam_mount must be called two times:
  1. As the last element in "auth" so it gets the password.
  2. As the last element in "session", where it performs the actual mount.
+
+#### Debian 12
+
+No special config is required, since `/etc/pam.d/common-auth` and `/etc/pam.d/common-session` contains required lines.
+
+#### Fedora 24 example
+An example `/etc/pam.d/sshd` on Fedora 24 and an example `/etc/pam.d/sddm` on Fedora 31 Workstation is shown below. 
 
 `/etc/pam.d/sshd`
 ```
