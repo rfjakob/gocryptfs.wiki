@@ -6,6 +6,8 @@ security add-generic-password -a ${USER} -s gocryptfs -w
 ```
 Type or paste in your gocryptfs password when prompted.
 
+
+## Create the launchd daemon plist file
 Now launch the text editor of your choice like Textmate and copy and paste this code:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
