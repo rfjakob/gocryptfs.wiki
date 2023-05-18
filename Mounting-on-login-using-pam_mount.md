@@ -6,7 +6,7 @@ Man pages:
 * https://manned.org/pam_mount.8
 * https://manned.org/pam_mount.conf.5
 
-The instructiosn here are tested on Fedora 24 and Fedora 31 Workstation with active SELinux.
+The instructions here are tested on Fedora 24 and Fedora 31 Workstation with active SELinux.
 
 This also works on Ubuntu 16.04 LTS after installing libpam-mount:
 ```
