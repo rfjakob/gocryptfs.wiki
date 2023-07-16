@@ -9,7 +9,7 @@ Character Set | Password length | Password length
 `A-Za-z0-9` (62) |  11 | 22
 `A-Za-z0-9%$&/...` (95) |  10 | 20
 
-Use this metod, to generate first KeePass password
+Use this metod, to create first KeePass password
 
 ![](https://user-images.githubusercontent.com/5884000/192772787-1ef51fcc-44a6-4817-ae93-c012896ccb31.png)
 
