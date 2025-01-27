@@ -40,7 +40,7 @@ Store the password (key `gocryptfspass` in (default) folder `Passwords` is used 
 Now the stored password can be accessed using
 
 ```bash
-kwallet-query -f Passwords -r gocryptfspass
+kwallet-query -f Passwords -r gocryptfspass kdewallet
 ```
 
 # Mounting with password from KDE Wallet
@@ -48,7 +48,7 @@ kwallet-query -f Passwords -r gocryptfspass
 The password can be used with the `--extpass` option:
 
 ```bash
-gocryptfs --extpass="kwallet-query -f Passwords -r gocryptfspass kdewallet" /path/to/encyrpted/folder /path/to/plain/folder
+gocryptfs --extpass="kwallet-query -f Passwords -r gocryptfspass kdewallet" /path/to/encrypted/folder /path/to/plain/folder
 ```
 
 ## Mounting on login
